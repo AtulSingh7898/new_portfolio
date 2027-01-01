@@ -1,10 +1,13 @@
 import React, { useEffect, useRef, useState } from "react";
+import images1 from "../../assets/about/jeferson-da-paulino-1fhzUGpPk5I-unsplash.jpg";
+import images2 from "../../assets/about/lee-campbell-DtDlVpy-vvQ-unsplash.jpg";
+import images3 from "../../assets/about/joshua-aragon-BMnhuwFYr7w-unsplash.jpg";
 
 /* ---------- Put your image URLs / imports here ---------- */
 const IMAGES = {
-  team: "", // e.g. "/images/team.jpg"
-  laptop: "", // e.g. "/images/laptop.jpg"
-  hands: "", // e.g. "/images/hands.jpg"
+  team: images1, // e.g. "/images/team.jpg"
+  laptop: images2, // e.g. "/images/laptop.jpg"
+  hands: images3, // e.g. "/images/hands.jpg"
 };
 
 /* ---------- Hooks ---------- */
